@@ -99,6 +99,7 @@ router.post("/api/stt", express.json({ limit: "20mb" }), async (req, res) => {
 
         /* Gemini models to try in order */
         const MODELS = [
+            "gemini-3.5-flash-lite",
             "gemini-2.5-flash",
             "gemini-2.5-flash-lite",
             "gemini-3-flash-preview",
@@ -152,7 +153,13 @@ router.post("/api/stt", express.json({ limit: "20mb" }), async (req, res) => {
             return res.status(429).json({ error: "AI is temporarily busy. Please wait a moment and try again." });
         }
 
-        return res.json({ success: true, transcript });
+        if (!transcript) {
+    return res.status(502).json({
+        error: "No transcription was returned. Try a short recording again."
+    });
+}
+
+return res.json({ success: true, transcript });
 
     } catch (err) {
         console.error("STT API error:", err.message);

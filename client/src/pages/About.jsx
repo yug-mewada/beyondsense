@@ -6,10 +6,10 @@ export default function About() {
       <section className="content-hero contact-hero-img">
         <div className="cover contact-hero-inner">
           <div className="cover narrow">
-            <span className="eyebrow eyebrow-dark">About SensiQ</span>
+            <span className="eyebrow eyebrow-dark">About BeyondSense</span>
             <h1>Inclusive education that respects how people actually learn.</h1>
             <p>
-              SensiQ is an e-learning experience shaped around accessibility first. We support learners who rely on alternative communication modes, assistive tools, and more thoughtful digital interaction.
+              BeyondSense is an e-learning experience shaped around accessibility first. We support learners who rely on alternative communication modes, assistive tools, and more thoughtful digital interaction.
             </p>
           </div>
           <div className="contact-hero-visual">

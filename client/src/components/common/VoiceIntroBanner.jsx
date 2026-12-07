@@ -23,7 +23,7 @@ export default function VoiceIntroBanner() {
     }
 
     const speakTimer = setTimeout(() => {
-      speakText('Welcome to SensiQ. Press Enter for yes to enable voice assistance, or press any other key for no.');
+      speakText('Welcome to BeyondSense. Press Enter for yes to enable voice assistance, or press any other key for no.');
     }, 800);
 
     const handleKeyDown = (e) => {
@@ -63,7 +63,7 @@ export default function VoiceIntroBanner() {
 
   return (
     <div className="vi-banner" id="viBanner">
-      Welcome to SensiQ. Press <strong>Enter</strong> to enable voice assistance, or press any other key to continue.
+      Welcome to BeyondSense. Press <strong>Enter</strong> to enable voice assistance, or press any other key to continue.
     </div>
   );
 }

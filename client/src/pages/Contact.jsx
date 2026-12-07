@@ -27,7 +27,7 @@ export default function Contact() {
     }
 
     setSubmitting(true);
-    const targetEmail = 'yugxxx@gmail.com';
+    const targetEmail = 'yugyug246@gmail.com';
     const emailSubject = `[SensiQ Contact] ${formData.subject || 'Message from ' + formData.name}`;
     const emailBody = `Name: ${formData.name}
 Email: ${formData.email}
@@ -85,8 +85,8 @@ ${formData.message}
               <h2>
                 <i className="fa-solid fa-envelope" style={{ color: 'var(--blue)' }}></i> Contact Details
               </h2>
-              <a href="mailto:yugxxx@gmail.com" className="contact-email-btn">
-                <i className="fa-solid fa-envelope"></i> yugxxx@gmail.com
+              <a href="mailto:yugyug246@gmail.com" className="contact-email-btn">
+                <i className="fa-solid fa-envelope"></i> yugyug246@gmail.com
               </a>
               <p style={{ marginTop: '1rem' }}>
                 <strong>Support focus:</strong> Onboarding, accessibility guidance, and learning pathway questions.

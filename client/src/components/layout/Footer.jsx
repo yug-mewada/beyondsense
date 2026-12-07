@@ -26,7 +26,7 @@ export default function Footer() {
           <h2 className="footer-heading">Need help?</h2>
           <p className="footer-copy">
             <a
-              href="mailto:yugxxx@gmail.com"
+              href="mailto:yugyug246@gmail.com"
               style={{
                 color: 'var(--gold)',
                 fontWeight: 600,
@@ -37,7 +37,7 @@ export default function Footer() {
               }}
             >
               <i className="fa-solid fa-envelope" aria-hidden="true"></i>
-              yugxxx@gmail.com
+              yugyug246@gmail.com
             </a>
           </p>
           <p className="footer-copy" style={{ marginTop: '.5rem' }}>

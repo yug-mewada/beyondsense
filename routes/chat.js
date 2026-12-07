@@ -27,6 +27,7 @@ async function askGemini(userMessage, apiKey) {
 
   // Models in priority order — tested and verified
   const MODELS = [
+    "gemini-3.5-flash-lite",
     "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
     "gemini-3.7-flash",
